@@ -2,7 +2,7 @@
 
 ZotRadar is a local literature radar for Zotero 10. It fetches new papers from configurable feeds, evaluates their relevance with editable scorecards, computes a reading-priority score, and brings search, review, and feedback into a native Zotero window. [简体中文](README.md)
 
-Current version: **5.4.1**. [Installable XPI](releases/5.4.1/ZotRadar-5.4.1-zotero10.xpi) · [SHA-256](releases/5.4.1/SHA256SUMS.txt) · [source ZIP](releases/5.4.1/ZotRadar-5.4.1-source.zip)
+Current version: **5.5.7**. [Installable XPI](https://github.com/poesein/ZotRadar/releases/download/v5.5.7/ZotRadar-5.5.7-zotero10.xpi) · [SHA-256](https://github.com/poesein/ZotRadar/releases/download/v5.5.7/ZotRadar-5.5.7-SHA256SUMS.txt) · [Source ZIP](https://github.com/poesein/ZotRadar/releases/download/v5.5.7/ZotRadar-5.5.7-source.zip)
 
 ## Features
 

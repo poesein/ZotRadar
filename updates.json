@@ -3,6 +3,17 @@
     "zotradar@poesein": {
       "updates": [
         {
+          "version": "5.5.7",
+          "update_link": "https://github.com/poesein/ZotRadar/releases/download/v5.5.7/ZotRadar-5.5.7-zotero10.xpi",
+          "update_hash": "sha256:218c0cf95ce956f0e7e7f82ce78d465415469db7bfad4c54b6c679766a3ffcef",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        },
+        {
           "version": "5.4.1",
           "update_link": "https://raw.githubusercontent.com/poesein/ZotRadar/main/releases/5.4.1/ZotRadar-5.4.1-zotero10.xpi",
           "update_hash": "sha256:97a86d91256ab2aaefc87cc91b99bd00f60febbe80e59c3e0747b34eba9da6ef",
